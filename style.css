@@ -201,240 +201,95 @@ input{
 }
 
 
-/* Basic Setup and Variables */
-:root {
-    --primary-blue: #0A66FF;
-    --dark-text: #1E1E1E;
-    --light-text: #707070;
-    --card-bg: #FFFFFF;
-    --border-color: #E0E0E0;
-    --rating-green: #4CAF50;
-}
-
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
 body {
-    background-color: #f8f8f8; /* Light background for the overall page */
-    padding: 50px 20px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
 }
 
-.container {
-    max-width: 1400px;
-    margin: 0 auto;
+.section {
     text-align: center;
+    padding: 40px 20px;
 }
 
-/* Header Section Styling */
-.header-section {
-    margin-bottom: 50px;
-}
-
-.popular-tag {
+.tag {
     display: inline-block;
-    background-color: #E3F2FD; /* Very light blue background */
-    color: var(--primary-blue);
-    font-size: 12px;
-    font-weight: bold;
-    padding: 8px 15px;
-    border-radius: 5px;
-    letter-spacing: 1px;
-    margin-bottom: 20px;
+    background: #e7efff;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #3a6cff;
+    margin-bottom: 10px;
 }
 
-.main-heading {
-    font-size: 38px;
-    font-weight: 600;
-    color: var(--dark-text);
+.title {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #222;
 }
 
-/* Car Deals Grid Layout */
-.deals-grid {
+.cards {
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 25px;
     flex-wrap: wrap;
-    margin-bottom: 50px;
 }
 
-/* Individual Car Card Styling */
-.car-card {
-    background-color: var(--card-bg);
-    border: 1px solid var(--border-color);
-    border-radius: 12px;
-    padding: 15px;
-    width: 100%;
-    max-width: 320px; /* Max width for each card */
+.card {
+    background: #fff;
+    width: 250px;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
     text-align: left;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
 }
 
-/* Image Placeholder */
-.image-placeholder {
-    height: 180px; /* Fixed height for the image area */
-    background-color: #e9ecef; /* Placeholder color */
-    border-radius: 8px;
-    margin-bottom: 15px;
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 16px;
-    font-weight: bold;
-    color: var(--light-text);
-    overflow: hidden; /* For the name tag positioning */
+.card img {
+    width: 100%;
+    height: 130px;
+    border-radius: 10px;
+    background: #ddd;
 }
 
-/* Placeholder Text for Car Names */
-.text-on-image {
-    position: absolute;
-    bottom: 5px;
-    left: 10px;
-    color: var(--dark-text);
-    font-size: 18px;
-    font-weight: 700;
-    /* Optional: background blur/gradient for better visibility if an image were used */
-}
-
-/* Special Name Tag (like Usama Ahmed) */
-.name-tag {
-    position: absolute;
-    top: 20px;
-    left: 0;
-    background-color: var(--dark-text);
-    color: white;
-    padding: 5px 10px;
-    border-radius: 0 5px 5px 0;
-    font-size: 12px;
-    font-weight: bold;
-    z-index: 10;
-}
-
-/* Car Name/Model (below image, only for Audi/BMW/Lambo in image) */
-.car-name-model {
+.car-name {
     font-size: 20px;
-    font-weight: 700;
-    color: var(--dark-text);
-    margin-bottom: 5px;
+    margin: 10px 0 5px;
 }
 
-/* Rating and Reviews */
-.rating-badge {
-    display: inline-block;
-    background-color: var(--rating-green);
-    color: white;
-    padding: 2px 6px;
-    border-radius: 4px;
+.rating {
     font-size: 14px;
-    font-weight: bold;
-    margin-right: 5px;
+    color: #555;
 }
-.reviews-count {
-    display: inline;
+
+.details {
+    list-style: none;
+    padding: 0;
     font-size: 14px;
-    color: var(--light-text);
-}
-
-/* Features/Specs Section */
-.features {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    margin-top: 15px;
-    margin-bottom: 15px;
-}
-
-.feature-item {
-    font-size: 14px;
-    color: var(--light-text);
-    white-space: nowrap; /* Keep feature items on one line */
-}
-
-.feature-item i {
-    color: var(--dark-text);
-    margin-right: 5px;
-}
-
-/* Separator Line */
-.divider {
-    border: none;
-    border-top: 1px solid #f0f0f0;
+    color: #666;
     margin: 10px 0;
 }
 
-/* Price Section */
-.price-section {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 15px;
+.details li {
+    margin-bottom: 4px;
 }
 
-.price-label {
-    font-size: 14px;
-    color: var(--light-text);
+.price {
+    font-weight: bold;
+    font-size: 18px;
+    margin: 10px 0;
 }
 
-.price-value {
-    font-size: 22px;
-    font-weight: 700;
-    color: var(--dark-text);
-}
-
-.price-unit {
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--light-text);
-}
-
-/* Rent Now Button */
-.rent-button {
+.btn {
     width: 100%;
-    background-color: var(--primary-blue);
-    color: white;
+    padding: 10px;
     border: none;
-    border-radius: 6px;
-    padding: 12px 0;
+    background: #1e63ff;
+    color: white;
     font-size: 16px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background-color 0.3s;
-}
-
-.rent-button:hover {
-    background-color: #0056e6;
-}
-
-/* Show All Button at the bottom */
-.show-all-button {
-    background-color: transparent;
-    border: 1px solid var(--border-color);
-    color: var(--dark-text);
-    padding: 12px 25px;
     border-radius: 8px;
-    font-size: 16px;
-    font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.3s;
-    margin-top: 20px;
 }
 
-.show-all-button:hover {
-    background-color: #f0f0f0;
-}
-
-/* Media Query for responsiveness */
-@media (max-width: 768px) {
-    .main-heading {
-        font-size: 30px;
-    }
-    .deals-grid {
-        gap: 20px;
-    }
-    .car-card {
-        max-width: 400px; /* Allow cards to take more width on smaller screens */
-    }
+.btn:hover {
+    background: #0048db;
 }
